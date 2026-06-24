@@ -17,7 +17,8 @@
                 <li><a href="#sobre">Sobre mim</a></li> <!--Link para a página sobre-->
                 <li><a href="#projetos">Projetos</a></li> <!--Link para a página de projetos-->
                 <li><a href="#contato">Contato</a></li> <!--Link para a página de contato-->
-                <li><a href="https://www.google.com.br/" target="_blank" rel="noopener noreferrer">Google</a></li> <!--Link para a página do Google-->
+                <li><a href="https://www.google.com.br/" target="_blank" rel="noopener noreferrer">Google</a></li>
+                <!--Link para a página do Google-->
             </ul>
         </nav>
     </header>
@@ -26,8 +27,8 @@
         <h2>Bem-vindo ao meu portfólio!</h2>
         <p>Olá! Meu nome é Mariana Malacarne e sou uma desenvolvedora web apaixonada por criar experiências digitais
             incríveis. Aqui você encontrará informações sobre mim, meus projetos e como entrar em contato.</p>
-        <img src="area de trabalho/mariana curso linguagem/senai/mariana.png"
-            alt="Foto de Mariana Malacarne" width="200"> <!--Imagem da Mariana-->
+        <img src="area de trabalho/mariana curso linguagem/senai/mariana.png" alt="Foto de Mariana Malacarne"
+            width="200"> <!--Imagem da Mariana-->
 
         <article>
             <h3>Sobre mim</h3>
@@ -51,7 +52,7 @@
             <h3>Projetos Recentes</h3>
 
             <p>
-                Este foi meu primeiro site, feito com HTML e CSS, no curso SCTEC. 
+                Este foi meu primeiro site, feito com HTML e CSS, no curso SCTEC.
 
             </p>
         </article>
@@ -61,22 +62,54 @@
 
 
         <p>&copy; 2026 Mariana Malacarne. Todos os direitos reservados.</p>
-        
-        
-        <section id="contato"> <!--Seção de contato--> 
+
+
+        <section id="contato"> <!--Seção de contato-->
             <h3> Tem um projeto em mente? Entre em contato!</h3>
+
+            <form action="" <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required><br>
+
+                <label for="assunto">Assunto:</label>
+                <select name="assunto" id="assunto" required>
+                    <option value="">Selecione um assunto</option>
+                    <option value="orçamento">Orçamento</option>
+                    <option value="projeto">Projeto</option>
+                    <option value="duvida">Dúvida</option>
+                    <option value="outro">Outro</option>
+                </select> <br>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" cols="20" rows="5" required></textarea><br>
+
+                <input type="checkbox" id="inscrição" name="inscrição">
+                <label for="inscrição">Desejo receber novidades e atualizações por email.</label><br>
+
+                <br>
+
+                <input type="submit" value="Enviar mensagem">
+            </form>
+
 
             <adress>
 
                 <p>Endereço: Rua Therrezinha Ferraza n°758, Tifa Monos, Jaraguá do Sul SC</p>
                 <p>Telefone: <a href="tel:+5547984612879">(47) 98461-2879</a></p>
                 <p>Email: <a href="mailto:marianamalacarne1523@gmail.com">marianamalacarne1523@gmail.com</a></p>
-                <p><a href="https://www.instagram.com/ma_malacarne/p/DZ8deJxEVNNmJbjxHDb40Wh0g8WKBECe7WUa6w0/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+                <p><a href="https://www.instagram.com/ma_malacarne/p/DZ8deJxEVNNmJbjxHDb40Wh0g8WKBECe7WUa6w0/"
+                        target="_blank" rel="noopener noreferrer">Instagram</a></p>
+
             </adress>
 
         </section>
 
-        </footer>
+    </footer>
 
 
 </body>
